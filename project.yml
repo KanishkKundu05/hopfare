@@ -18,6 +18,7 @@ targets:
     sources: [Hopfare]
     settings:
       base:
+        TARGETED_DEVICE_FAMILY: '1'
         PRODUCT_BUNDLE_IDENTIFIER: com.kanishkkundu.hopfare
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: Hopfare
