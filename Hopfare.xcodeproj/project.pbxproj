@@ -1,0 +1,532 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		20CFBA20F872311B75FC2FB0 /* HopfareApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EE0902B308661159C897B66 /* HopfareApp.swift */; };
+		5BF873B9815F3B58128A2757 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 79E5B48BF9E1B4B58DBA24B0 /* Assets.xcassets */; };
+		942727818DBCC0D28E8218B9 /* HopfareUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3631BCAF27593AC1C30B93A7 /* HopfareUITests.swift */; };
+		C14ED551046055BD34C2C122 /* HopfareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED5902DE55FC035620CED6E /* HopfareView.swift */; };
+		C772202AC77E25F27235F47F /* TripTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50F7922AD91568029AAB46A /* TripTests.swift */; };
+		C8C1C85A1815AC2A9D96BE43 /* Trip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D260D7875585EE0988DF38C /* Trip.swift */; };
+		E636002EBCA349E85E1DEE7E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 2638C2CC75A732020D00C466 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		177F50CF712AF22D1011E71D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2FF13711DF37852C6FD366F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C45EBF03B00FE9E89E22606F;
+			remoteInfo = Hopfare;
+		};
+		A5F862E381FDC5D6268650D8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D2FF13711DF37852C6FD366F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C45EBF03B00FE9E89E22606F;
+			remoteInfo = Hopfare;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0E6381326F270311B77D880A /* HopfareTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HopfareTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		16B0EEE9D0E6CFFF47016AA9 /* Hopfare.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Hopfare.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1EE0902B308661159C897B66 /* HopfareApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HopfareApp.swift; sourceTree = "<group>"; };
+		2638C2CC75A732020D00C466 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3631BCAF27593AC1C30B93A7 /* HopfareUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HopfareUITests.swift; sourceTree = "<group>"; };
+		376745C3A8511815AA713A1F /* HopfareUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HopfareUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3ED5902DE55FC035620CED6E /* HopfareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HopfareView.swift; sourceTree = "<group>"; };
+		6D260D7875585EE0988DF38C /* Trip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trip.swift; sourceTree = "<group>"; };
+		79E5B48BF9E1B4B58DBA24B0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A50F7922AD91568029AAB46A /* TripTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		05426D47F270D0B0D4D22D79 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				16B0EEE9D0E6CFFF47016AA9 /* Hopfare.app */,
+				0E6381326F270311B77D880A /* HopfareTests.xctest */,
+				376745C3A8511815AA713A1F /* HopfareUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		34ECDC81B0769CE5D0F8077F = {
+			isa = PBXGroup;
+			children = (
+				59EB13A53529B11962DF1BDC /* Hopfare */,
+				7EE21C5FF8F1BCE02C22F774 /* HopfareTests */,
+				4520C9D50D2B26028D622DCD /* HopfareUITests */,
+				05426D47F270D0B0D4D22D79 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4520C9D50D2B26028D622DCD /* HopfareUITests */ = {
+			isa = PBXGroup;
+			children = (
+				3631BCAF27593AC1C30B93A7 /* HopfareUITests.swift */,
+			);
+			path = HopfareUITests;
+			sourceTree = "<group>";
+		};
+		59EB13A53529B11962DF1BDC /* Hopfare */ = {
+			isa = PBXGroup;
+			children = (
+				79E5B48BF9E1B4B58DBA24B0 /* Assets.xcassets */,
+				1EE0902B308661159C897B66 /* HopfareApp.swift */,
+				3ED5902DE55FC035620CED6E /* HopfareView.swift */,
+				2638C2CC75A732020D00C466 /* PrivacyInfo.xcprivacy */,
+				6D260D7875585EE0988DF38C /* Trip.swift */,
+			);
+			path = Hopfare;
+			sourceTree = "<group>";
+		};
+		7EE21C5FF8F1BCE02C22F774 /* HopfareTests */ = {
+			isa = PBXGroup;
+			children = (
+				A50F7922AD91568029AAB46A /* TripTests.swift */,
+			);
+			path = HopfareTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		38C0E5183DF499F3BC92D09F /* HopfareTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D36C86A6BC1543DE5A7EDC8 /* Build configuration list for PBXNativeTarget "HopfareTests" */;
+			buildPhases = (
+				41F961741BB4703F084A6751 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2A3DFA045902FEDDA8A5A523 /* PBXTargetDependency */,
+			);
+			name = HopfareTests;
+			packageProductDependencies = (
+			);
+			productName = HopfareTests;
+			productReference = 0E6381326F270311B77D880A /* HopfareTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C45EBF03B00FE9E89E22606F /* Hopfare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2605CE8F7A7E72C6ED6323AE /* Build configuration list for PBXNativeTarget "Hopfare" */;
+			buildPhases = (
+				C8BB3CD0A069F6AC2FAC993B /* Sources */,
+				F865BBFDAE6A03B5D87D73C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Hopfare;
+			packageProductDependencies = (
+			);
+			productName = Hopfare;
+			productReference = 16B0EEE9D0E6CFFF47016AA9 /* Hopfare.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EEEF1ED4E0A52E464950F3A7 /* HopfareUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D13DF726B9E21F121492BE37 /* Build configuration list for PBXNativeTarget "HopfareUITests" */;
+			buildPhases = (
+				4B6E859DF6C90BC3CC6ACBB5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				365434B39D14B8C457F1D5B3 /* PBXTargetDependency */,
+			);
+			name = HopfareUITests;
+			packageProductDependencies = (
+			);
+			productName = HopfareUITests;
+			productReference = 376745C3A8511815AA713A1F /* HopfareUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D2FF13711DF37852C6FD366F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					38C0E5183DF499F3BC92D09F = {
+						DevelopmentTeam = KYH9RGG3U6;
+						ProvisioningStyle = Automatic;
+					};
+					C45EBF03B00FE9E89E22606F = {
+						DevelopmentTeam = KYH9RGG3U6;
+						ProvisioningStyle = Automatic;
+					};
+					EEEF1ED4E0A52E464950F3A7 = {
+						DevelopmentTeam = KYH9RGG3U6;
+						ProvisioningStyle = Automatic;
+						TestTargetID = C45EBF03B00FE9E89E22606F;
+					};
+				};
+			};
+			buildConfigurationList = C46D79B768D4F5979A657184 /* Build configuration list for PBXProject "Hopfare" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 34ECDC81B0769CE5D0F8077F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C45EBF03B00FE9E89E22606F /* Hopfare */,
+				38C0E5183DF499F3BC92D09F /* HopfareTests */,
+				EEEF1ED4E0A52E464950F3A7 /* HopfareUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F865BBFDAE6A03B5D87D73C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BF873B9815F3B58128A2757 /* Assets.xcassets in Resources */,
+				E636002EBCA349E85E1DEE7E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		41F961741BB4703F084A6751 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C772202AC77E25F27235F47F /* TripTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4B6E859DF6C90BC3CC6ACBB5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				942727818DBCC0D28E8218B9 /* HopfareUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C8BB3CD0A069F6AC2FAC993B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20CFBA20F872311B75FC2FB0 /* HopfareApp.swift in Sources */,
+				C14ED551046055BD34C2C122 /* HopfareView.swift in Sources */,
+				C8C1C85A1815AC2A9D96BE43 /* Trip.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2A3DFA045902FEDDA8A5A523 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C45EBF03B00FE9E89E22606F /* Hopfare */;
+			targetProxy = A5F862E381FDC5D6268650D8 /* PBXContainerItemProxy */;
+		};
+		365434B39D14B8C457F1D5B3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C45EBF03B00FE9E89E22606F /* Hopfare */;
+			targetProxy = 177F50CF712AF22D1011E71D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		39F94A318C4A6B77E74758A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kanishkkundu.HopfareUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Hopfare;
+			};
+			name = Debug;
+		};
+		3F8E5AF0150AB4FA0F799B8F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kanishkkundu.HopfareUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Hopfare;
+			};
+			name = Release;
+		};
+		536C89715CC2A3879A556E6D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Hopfare;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kanishkkundu.hopfare;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5F99C8737B40ED855341F5C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = KYH9RGG3U6;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7FF06E652473CBEBA6617ACF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = KYH9RGG3U6;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C62E51C4A02F0DADED869A4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kanishkkundu.HopfareTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hopfare.app/Hopfare";
+			};
+			name = Debug;
+		};
+		D38E9499391178668EECE09E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Hopfare;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kanishkkundu.hopfare;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D92C5B314562AAB8D3CBD473 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.kanishkkundu.HopfareTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Hopfare.app/Hopfare";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D36C86A6BC1543DE5A7EDC8 /* Build configuration list for PBXNativeTarget "HopfareTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C62E51C4A02F0DADED869A4C /* Debug */,
+				D92C5B314562AAB8D3CBD473 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2605CE8F7A7E72C6ED6323AE /* Build configuration list for PBXNativeTarget "Hopfare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D38E9499391178668EECE09E /* Debug */,
+				536C89715CC2A3879A556E6D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C46D79B768D4F5979A657184 /* Build configuration list for PBXProject "Hopfare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7FF06E652473CBEBA6617ACF /* Debug */,
+				5F99C8737B40ED855341F5C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D13DF726B9E21F121492BE37 /* Build configuration list for PBXNativeTarget "HopfareUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39F94A318C4A6B77E74758A7 /* Debug */,
+				3F8E5AF0150AB4FA0F799B8F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D2FF13711DF37852C6FD366F /* Project object */;
+}
